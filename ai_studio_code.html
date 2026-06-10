@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Focus Gym - Transform Your Body</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Oswald & Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gymDark: '#0b0b0c',
+            gymCard: '#151518',
+            gymOrange: '#E25C24',
+            gymMuted: '#9ca3af',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Oswald', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Global styles for dark metallic style aesthetics */
+    body {
+      background-color: #0b0b0c;
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+    }
+    .heading-font {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .text-gradient-orange {
+      background: linear-gradient(135deg, #e25c24 0%, #ff7a45 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- NAVIGATION HEADER -->
+  <header class="w-full bg-gymDark/95 backdrop-blur-md border-b border-zinc-900 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo / Name -->
+      <a href="#" class="flex items-center space-x-2">
+        <i class="fa-solid fa-dumbbell text-gymOrange text-2xl"></i>
+        <span class="heading-font text-xl font-bold tracking-wider text-white">HEALTH <span class="text-gymOrange">FOCUS</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#" class="heading-font text-sm font-medium tracking-wider text-white hover:text-gymOrange transition duration-300">Home</a>
+        <a href="#about" class="heading-font text-sm font-medium tracking-wider text-zinc-400 hover:text-gymOrange transition duration-300">About</a>
+        <a href="#programs" class="heading-font text-sm font-medium tracking-wider text-zinc-400 hover:text-gymOrange transition duration-300">Programs</a>
+        <a href="#schedule" class="heading-font text-sm font-medium tracking-wider text-zinc-400 hover:text-gymOrange transition duration-300">Schedule</a>
+        <a href="#blog" class="heading-font text-sm font-medium tracking-wider text-zinc-400 hover:text-gymOrange transition duration-300">Blog</a>
+        <a href="#contact" class="heading-font text-sm font-medium tracking-wider text-zinc-400 hover:text-gymOrange transition duration-300">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-zinc-400 hover:text-white focus:outline-none">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gymDark border-b border-zinc-900 px-4 pt-2 pb-6 space-y-3">
+      <a href="#" class="block heading-font text-base font-medium text-white">Home</a>
+      <a href="#about" class="block heading-font text-base font-medium text-zinc-400">About</a>
+      <a href="#programs" class="block heading-font text-base font-medium text-zinc-400">Programs</a>
+      <a href="#schedule" class="block heading-font text-base font-medium text-zinc-400">Schedule</a>
+      <a href="#blog" class="block heading-font text-base font-medium text-zinc-400">Blog</a>
+      <a href="#contact" class="block heading-font text-base font-medium text-zinc-400">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-[85vh] flex items-center bg-cover bg-center" style="background-image: linear-gradient(to right, #0b0b0c 45%, rgba(11, 11, 12, 0.7) 70%, rgba(11, 11, 12, 0.3) 100%), url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1600&auto=format&fit=crop');">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full relative z-10">
+      <div class="max-w-xl md:max-w-2xl lg:max-w-3xl">
+        <h1 class="heading-font text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight">
+          Transform <br>
+          <span class="text-gymOrange">Your Body</span> <br>
+          Achieve Your Goals
+        </h1>
+        
+        <div class="mt-8">
+          <a href="#join" class="inline-block heading-font bg-gymOrange hover:bg-orange-600 text-white font-semibold px-8 py-3 rounded shadow-lg shadow-gymOrange/20 transition duration-300">
+            Get Started
+          </a>
+        </div>
+
+        <p class="mt-4 heading-font text-xs tracking-widest text-zinc-500 uppercase">
+          Unleash Your Full Potential
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS SECTION -->
+  <section id="programs" class="py-24 border-t border-zinc-900 bg-gymDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="mb-12">
+        <h2 class="heading-font text-3xl font-bold tracking-wider text-white flex items-center gap-3">
+          <span class="w-1.5 h-6 bg-gymOrange inline-block"></span>
+          Our Programs
+        </h2>
+        <p class="heading-font text-xs tracking-widest text-gymOrange uppercase mt-1">Choose Your Workout</p>
+      </div>
+
+      <!-- Program Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1: Strength Training -->
+        <div class="bg-gymCard border border-zinc-800 rounded overflow-hidden group hover:border-zinc-700 transition duration-300">
+          <div class="h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Strength Training" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="heading-font text-xl font-bold text-white">Strength Training</h3>
+            <p class="text-zinc-400 text-sm mt-1">Build Muscle & Power</p>
+          </div>
+        </div>
+
+        <!-- Card 2: HIIT & Cardio (Highlighted style matching screenshot) -->
+        <div class="bg-gymOrange border border-gymOrange rounded overflow-hidden group transition duration-300 shadow-xl shadow-gymOrange/10">
+          <div class="h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&w=600&q=80" alt="HIIT & Cardio" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="heading-font text-xl font-bold text-zinc-950">HIIT & Cardio</h3>
+            <p class="text-zinc-900 font-medium text-sm mt-1">Burn Fat & Boost Endurance</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Yoga & Flexibility -->
+        <div class="bg-gymCard border border-zinc-800 rounded overflow-hidden group hover:border-zinc-700 transition duration-300">
+          <div class="h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Yoga & Flexibility" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="heading-font text-xl font-bold text-white">Yoga & Flexibility</h3>
+            <p class="text-zinc-400 text-sm mt-1">Improve Balance & Flexibility</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS STORIES SECTION -->
+  <section class="py-24 border-t border-zinc-900 bg-gymDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="mb-12">
+        <h2 class="heading-font text-3xl font-bold tracking-wider text-white flex items-center gap-3">
+          <span class="w-1.5 h-6 bg-gymOrange inline-block"></span>
+          Success Stories
+        </h2>
+        <p class="heading-font text-xs tracking-widest text-gymOrange uppercase mt-1">Real Results From Our Members</p>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="bg-gymCard border border-zinc-800 rounded p-6 sm:p-8 flex flex-col sm:flex-row items-start gap-6 relative">
+          <div class="w-20 h-20 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Sarah M." class="w-full h-full object-cover">
+          </div>
+          <div class="flex-grow">
+            <p class="text-zinc-300 italic text-base leading-relaxed">"I lost 20 lbs and gained muscle. Best decision ever!"</p>
+            <div class="mt-4">
+              <h4 class="heading-font text-white font-bold tracking-wide">Sarah M.</h4>
+              <p class="text-gymOrange text-xs uppercase font-medium mt-0.5">Lost 20 lbs</p>
+            </div>
+          </div>
+          <div class="absolute bottom-6 right-6 w-8 h-8 rounded bg-gymOrange/10 border border-gymOrange/20 flex items-center justify-center text-gymOrange text-xs">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-gymCard border border-zinc-800 rounded p-6 sm:p-8 flex flex-col sm:flex-row items-start gap-6 relative">
+          <div class="w-20 h-20 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Jason R." class="w-full h-full object-cover">
+          </div>
+          <div class="flex-grow">
+            <p class="text-zinc-300 italic text-base leading-relaxed">"Transformed my body in just 3 months!"</p>
+            <div class="mt-4">
+              <h4 class="heading-font text-white font-bold tracking-wide">Jason R.</h4>
+              <p class="text-gymOrange text-xs uppercase font-medium mt-0.5">Gained 15 lbs of Muscle</p>
+            </div>
+          </div>
+          <div class="absolute bottom-6 right-6 w-8 h-8 rounded bg-gymOrange/10 border border-gymOrange/20 flex items-center justify-center text-gymOrange text-xs">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASS SCHEDULE SECTION -->
+  <section id="schedule" class="py-24 border-t border-zinc-900 bg-gymDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="mb-12">
+        <h2 class="heading-font text-3xl font-bold tracking-wider text-white flex items-center gap-3">
+          <span class="w-1.5 h-6 bg-gymOrange inline-block"></span>
+          Class Schedule
+        </h2>
+        <p class="heading-font text-xs tracking-widest text-gymOrange uppercase mt-1">Find Your Perfect Class</p>
+      </div>
+
+      <!-- Schedule Table/Grid -->
+      <div class="overflow-x-auto rounded border border-zinc-800 bg-gymCard">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-zinc-800 bg-gymDark/50">
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Time</th>
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Monday</th>
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Tuesday</th>
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Wednesday</th>
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Thursday</th>
+              <th class="p-4 heading-font text-sm font-semibold tracking-wider text-zinc-400">Friday</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/50">
+            <!-- Row 1 -->
+            <tr>
+              <td class="p-4 heading-font text-sm font-bold text-white">9:00 AM</td>
+              <td class="p-4 text-zinc-300 text-sm">HIIT</td>
+              <td class="p-4 text-zinc-300 text-sm">Yoga</td>
+              <td class="p-4 text-zinc-300 text-sm">Strength</td>
+              <td class="p-4 text-zinc-300 text-sm">Yoga</td>
+              <td class="p-4 text-zinc-300 text-sm">Yoga</td>
+            </tr>
+            <!-- Row 2 -->
+            <tr>
+              <td class="p-4 heading-font text-sm font-bold text-white">12:00 PM</td>
+              <td class="p-4 text-zinc-300 text-sm">HIIT</td>
+              <td class="p-4 text-zinc-300 text-sm">Yoga</td>
+              <td class="p-4 text-zinc-300 text-sm">Cardio</td>
+              <td class="p-4 text-zinc-300 text-sm">Cardio</td>
+              <td class="p-4 text-zinc-300 text-sm">Spin Class</td>
+            </tr>
+            <!-- Row 3 (Highlighted cells styled to match original schedule screenshot) -->
+            <tr>
+              <td class="p-4 heading-font text-sm font-bold text-white">5:00 PM</td>
+              <td class="p-4 bg-gymOrange text-zinc-950 font-semibold text-sm">Pilates</td>
+              <td class="p-4 text-zinc-300 text-sm">Strength</td>
+              <td class="p-4 bg-gymOrange text-zinc-950 font-semibold text-sm">Pilates</td>
+              <td class="p-4 text-zinc-300 text-sm">Pilates</td>
+              <td class="p-4 text-zinc-300 text-sm">Strength</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Action Button below schedule -->
+      <div class="mt-8 text-left">
+        <a href="#schedule-full" class="inline-block heading-font bg-gymOrange hover:bg-orange-600 text-white font-semibold px-6 py-2.5 rounded shadow-lg transition duration-300 text-sm">
+          View Full Schedule
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA: JOIN US TODAY SECTION -->
+  <section id="join" class="py-24 border-t border-zinc-900 bg-gymDark relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <div class="w-12 h-1 bg-gymOrange mx-auto mb-6"></div>
+      <h2 class="heading-font text-4xl sm:text-5xl font-bold tracking-wider text-white">Join Us Today</h2>
+      <p class="heading-font text-xs tracking-widest text-gymOrange uppercase mt-2">Start Your Fitness Journey</p>
+
+      <!-- CTA Buttons -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
+        <a href="#trial" class="w-full sm:w-auto px-8 py-4 bg-gymOrange hover:bg-orange-600 text-white font-semibold rounded heading-font tracking-wide transition duration-300 shadow-lg shadow-gymOrange/20">
+          Get A Free Trial
+        </a>
+        <a href="#membership" class="w-full sm:w-auto px-8 py-4 bg-transparent hover:bg-zinc-900 border border-zinc-700 text-white font-semibold rounded heading-font tracking-wide transition duration-300">
+          Become A Member
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 border-t border-zinc-900 bg-gymDark/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="heading-font text-xs sm:text-sm text-zinc-500 tracking-wider">
+        CALL US: <span class="text-zinc-300 font-medium">(123) 456-7890</span> 
+        <span class="mx-3 text-zinc-700">|</span> 
+        VISIT US: <span class="text-zinc-300 font-medium">123 HEALTH FOCUS ST., FITNESS CITY</span>
+      </p>
+      <p class="text-xs text-zinc-600 mt-4">&copy; 2026 Health Focus Gym. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE NAVIGATION DRAWER SCRIPT -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
